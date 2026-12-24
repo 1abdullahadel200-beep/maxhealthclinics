@@ -1,0 +1,6 @@
+{
+  "name": "Max Health Clinics | عيادات ماكس هيلث التخصصية",
+  "description": "موقع عيادات ماكس هيلث التخصصية للحجز السريع واستعراض التخصصات الطبية والتحدث مع المساعد الصوتي الذكي باللغة العربية.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
